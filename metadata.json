@@ -1,0 +1,6 @@
+{
+  "name": "Caloriq",
+  "description": "100% private, offline-capable BMI, BMR & Daily Calorie (TDEE) planner running instantaneously in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

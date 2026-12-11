@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF8F5;
+    color: #1C1917;
+  }
+
+  /* Remove default number input spin buttons for cleaner typography */
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+/* Custom calm botanical teal range slider with 44px touch target */
+input[type="range"].caloriq-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 44px;
+  background: transparent;
+  outline: none;
+  touch-action: pan-y;
+}
+
+input[type="range"].caloriq-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: transparent;
+}
+
+input[type="range"].caloriq-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  margin-top: -8px;
+  border-radius: 50%;
+  background: #0F766E;
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(28, 25, 23, 0.24);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type="range"].caloriq-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+  background: #0D655E;
+}
+
+input[type="range"].caloriq-slider:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid #0F766E;
+  outline-offset: 2px;
+}
+
+input[type="range"].caloriq-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: transparent;
+}
+
+input[type="range"].caloriq-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #0F766E;
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(28, 25, 23, 0.24);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type="range"].caloriq-slider:focus-visible::-moz-range-thumb {
+  outline: 2px solid #0F766E;
+  outline-offset: 2px;
+}
